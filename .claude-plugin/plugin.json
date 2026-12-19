@@ -1,0 +1,7 @@
+{
+  "name": "ora",
+  "description": "Ora turns your MacBook notch into a button for an aura reading. Hold the notch, a glossy drop falls into the page, and your aura orb fills.",
+  "author": { "name": "Jazlynn Kurniandra", "url": "https://github.com/jazlynnkurni" },
+  "homepage": "https://ora-aura.vercel.app",
+  "repository": "https://github.com/jazlynnkurni/ora"
+}

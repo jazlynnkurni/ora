@@ -1,0 +1,15 @@
+{
+  "name": "ora",
+  "description": "Ora, the MacBook notch aura reader, as a Claude Code plugin.",
+  "owner": {
+    "name": "Jazlynn Kurniandra",
+    "url": "https://github.com/jazlynnkurni"
+  },
+  "plugins": [
+    {
+      "name": "ora",
+      "source": "./",
+      "description": "Ora turns your MacBook notch into a button for an aura reading."
+    }
+  ]
+}
